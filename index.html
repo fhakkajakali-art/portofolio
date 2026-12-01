@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portofolio Editorial Mahasiswa Teknik Informatika — Profil, Pendidikan, Keahlian, Proyek Perangkat Lunak, dan Kontak." />
+  <title>Creative Portfolio | Mahasiswa Teknik Informatika</title>
+
+  <!-- Google Fonts: Anton (display condensed tebal persis referensi) + Inter (body & metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <!-- Navigasi Minimal Mengambang agar mudah loncat antar bagian -->
+  <nav class="floating-nav" aria-label="Navigasi Slide Portofolio">
+    <a href="#slide-hero" class="fnav-link active">01</a>
+    <a href="#slide-about" class="fnav-link">02</a>
+    <a href="#slide-education" class="fnav-link">03</a>
+    <a href="#slide-projects" class="fnav-link">04</a>
+    <a href="#slide-contact" class="fnav-link">05</a>
+  </nav>
+
+  <main>
+    <!-- =================================================================
+         SLIDE 1: HERO ("PORTFOLIO" merah raksasa + potret di tengah + blur B&W)
+         ================================================================= -->
+    <section class="slide slide-hero" id="slide-hero">
+      <!-- Latar belakang foto monochrome motion-blur -->
+      <div class="hero-bg-layer" aria-hidden="true">
+        <img src="assets/img/hero-blur-bg.jpg" alt="" class="hero-bg-img" />
+        <div class="hero-bg-overlay"></div>
+      </div>
+
+      <div class="slide-inner">
+        <header class="meta-bar meta-top">
+          <span>CREATIVE PORTFOLIO</span>
+          <span>DEC 01, 2026</span>
+        </header>
+
+        <div class="hero-stage">
+          <!-- Teks raksasa PORTFOLIO di belakang potret -->
+          <h1 class="hero-mega-title" aria-label="PORTFOLIO">PORTFOLIO</h1>
+
+          <!-- Potret cutout berada di depan teks PORTFOLIO (z-index lebih tinggi) -->
+          <div class="hero-portrait-wrap">
+            <img src="assets/img/foto-1.png" alt="Potret Mahasiswa Teknik Informatika"
+              class="hero-portrait portrait-upper" />
+          </div>
+
+          <!-- Teks perkenalan di kiri bawah area hero -->
+          <div class="hero-intro">
+            <span class="hero-intro-rule" aria-hidden="true"></span>
+            <h2 class="hero-intro-title">
+              Mahasiswa S1 <span class="text-red">Teknik Informatika</span>
+            </h2>
+            <p class="hero-caption">
+              Saya berfokus pada pengembangan aplikasi web, perancangan UI/UX, dan arsitektur
+              backend. Saya tertarik menciptakan solusi digital dengan desain yang modern,
+              intuitif, dan fungsional.
+            </p>
+          </div>
+        </div>
+
+        <footer class="meta-bar meta-bottom">
+          <div class="meta-left-group">
+            <a href="#slide-projects">portofoliokamu.dev</a>
+            <a href="https://github.com/username-kamu" target="_blank" rel="noopener noreferrer">@usernamekamu</a>
+          </div>
+          <span>[Lebak Banten, Indonesia]</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SLIDE 2: ABOUT ("HELLO, I'M [NAMA]" di kiri + lingkaran merah & potret di kanan)
+         ================================================================= -->
+    <section class="slide slide-dark" id="slide-about">
+      <div class="slide-inner">
+        <header class="meta-bar meta-top">
+          <span>CREATIVE PORTFOLIO</span>
+          <span>DEC 01, 2026</span>
+        </header>
+
+        <div class="split-layout">
+          <div class="split-text">
+            <h2 class="display-heading">
+              HELLO, I&rsquo;M<br />
+              FAKHORI SABIQIE<br />
+              ISKANDAR
+            </h2>
+
+            <p class="editorial-body">
+              Saya adalah mahasiswa Teknik Informatika di <strong>[Nama Universitas]</strong>
+              yang antusias membangun solusi digital berbasis web dan perangkat lunak. Terbiasa
+              bekerja dengan struktur data, basis data relasional, serta pengembangan antarmuka
+              responsif menggunakan HTML, CSS, JavaScript, PHP, dan Python.
+            </p>
+
+            <div class="editorial-actions">
+              <a href="#slide-projects" class="btn-editorial">LIHAT PROYEK</a>
+              <a href="#slide-contact" class="btn-editorial-outline">HUBUNGI SAYA</a>
+            </div>
+          </div>
+
+          <div class="split-visual right-visual">
+            <div class="red-circle" aria-hidden="true"></div>
+            <img src="assets/img/foto-2.png" alt="Potret profil mahasiswa"
+              class="circle-portrait circle-portrait-wide" />
+          </div>
+        </div>
+
+        <footer class="meta-bar meta-bottom">
+          <div class="meta-left-group">
+            <a href="#slide-projects">portofoliokamu.dev</a>
+            <a href="https://github.com/username-kamu" target="_blank" rel="noopener noreferrer">@usernamekamu</a>
+            <span>[Lebak Banten, Indonesia]</span>
+          </div>
+          <span>S1 TEKNIK INFORMATIKA</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SLIDE 3: EDUCATION (Lingkaran merah & potret di kiri + "MY EDUCATION" di kanan)
+         ================================================================= -->
+    <section class="slide slide-dark" id="slide-education">
+      <div class="slide-inner">
+        <header class="meta-bar meta-top">
+          <span>CREATIVE PORTFOLIO</span>
+          <span>DEC 01, 2026</span>
+        </header>
+
+        <div class="split-layout split-reverse">
+          <div class="split-visual left-visual">
+            <div class="red-circle" aria-hidden="true"></div>
+            <div class="circle-portrait-wrap">
+              <img src="assets/img/foto-1.png" alt="Potret latar belakang pendidikan"
+                class="circle-portrait portrait-upper" />
+            </div>
+          </div>
+
+          <div class="split-text">
+            <h2 class="display-heading">
+              MY<br />
+              EDUCATION
+            </h2>
+
+            <div class="edu-list">
+              <article class="edu-item">
+                <div class="edu-row">
+                  <h3>[Nama Universitas] — S1 Teknik Informatika</h3>
+                  <span class="edu-year">(2023 - 2027)</span>
+                </div>
+                <p>
+                  Mempelajari Algoritma &amp; Struktur Data, Pemrograman Web, Basis Data,
+                  Rekayasa Perangkat Lunak, serta Jaringan Komputer. Aktif sebagai anggota
+                  Himpunan Mahasiswa Teknik Informatika.
+                </p>
+              </article>
+
+              <article class="edu-item">
+                <div class="edu-row">
+                  <h3>[Nama SMA / SMK] — Jurusan IPA / RPL</h3>
+                  <span class="edu-year">(2020 - 2023)</span>
+                </div>
+                <p>
+                  Memulai dasar logika pemrograman, perancangan web statis, dan aktif dalam
+                  kegiatan ekstrakurikuler teknologi informasi serta lomba komputer tingkat daerah.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <footer class="meta-bar meta-bottom">
+          <div class="meta-left-group">
+            <a href="#slide-projects">portofoliokamu.dev</a>
+            <a href="https://github.com/username-kamu" target="_blank" rel="noopener noreferrer">@usernamekamu</a>
+          </div>
+          <span>[Lebak Banten, Indonesia]</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SLIDE 4: FEATURED PROJECT (Hanya 1 Proyek UI/UX Diskominfo Provinsi Banten)
+         ================================================================= -->
+    <section class="slide slide-dark" id="slide-projects">
+      <div class="slide-inner">
+        <header class="meta-bar meta-top">
+          <span>FEATURED WORK &amp; UI/UX CASE STUDY</span>
+          <span>INFORMATICS PROJECT</span>
+        </header>
+
+        <div class="projects-header-row">
+          <h2 class="display-heading">
+            MY <span class="text-red">PROJECT</span>
+          </h2>
+        </div>
+
+        <article class="featured-project-card">
+          <div class="featured-project-top">
+            <span class="e-project-num">01</span>
+            <span class="featured-tag">UI/UX DESIGN · WEBSITE PENDAFTARAN MAGANG</span>
+          </div>
+
+          <h3 class="featured-project-title">
+            PERANCANGAN ANTARMUKA PENGGUNA (UI/UX) WEBSITE PENDAFTARAN MAGANG PADA DINAS
+            KOMUNIKASI DAN INFORMATIKA, PROVINSI BANTEN
+          </h3>
+
+          <div class="featured-project-details">
+            <div class="featured-col">
+              <h4>RINGKASAN PROYEK</h4>
+              <p>
+                Merancang antarmuka pengguna (UI) dan pengalaman pengguna (UX) website
+                pendaftaran magang resmi untuk memudahkan calon peserta magang (mahasiswa/siswa)
+                dalam mengakses informasi kuota, mengunggah berkas persyaratan, dan memantau
+                status seleksi secara transparan pada Dinas Komunikasi dan Informatika Provinsi Banten.
+              </p>
+            </div>
+
+            <div class="featured-col">
+              <h4>RUANG LINGKUP PERANCANGAN</h4>
+              <ul class="featured-points">
+                <li>Analisis kebutuhan pengguna &amp; penyusunan <em>User Flow</em> pendaftaran</li>
+                <li>Pembuatan <em>Wireframe</em> halaman landing, form pendaftaran, dan dashboard status</li>
+                <li>Perancangan <em>High-Fidelity UI</em> responsif serta komponen <em>Design System</em></li>
+                <li>Pembuatan <em>Interactive Prototype</em> siap uji coba bagi pendaftar &amp; admin</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="e-project-meta">
+            <span>FIGMA · USER FLOW · WIREFRAME · PROTOTYPING</span>
+            <div class="project-meta-actions">
+              <button type="button" class="btn-editorial" id="open-doc-btn">LIHAT DOKUMENTASI</button>
+              <a href="#slide-contact" class="btn-editorial-outline">HUBUNGI ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Strip Keahlian Teknis -->
+        <div class="tech-strip">
+          <span class="tech-strip-label">CORE TECH STACK &amp; TOOLS:</span>
+          <span class="tech-strip-items">
+            FIGMA / UI/UX DESIGN / WIREFRAMING / PROTOTYPING / HTML5 / CSS3 / JAVASCRIPT / GIT
+          </span>
+        </div>
+
+        <footer class="meta-bar meta-bottom">
+          <div class="meta-left-group">
+            <a href="#slide-hero">KEMBALI KE ATAS ↑</a>
+          </div>
+          <span>STATIC WEB · NO DATABASE</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SLIDE 5: CONTACT (Statis tanpa database — mailto & salin email)
+         ================================================================= -->
+    <section class="slide slide-dark" id="slide-contact">
+      <div class="slide-inner">
+        <header class="meta-bar meta-top">
+          <span>CONTACT &amp; COLLABORATION</span>
+          <span>OPEN FOR INTERNSHIP</span>
+        </header>
+
+        <div class="split-layout contact-split">
+          <div class="split-text">
+            <h2 class="display-heading">
+              LET&rsquo;S WORK<br />
+              <span class="text-red">TOGETHER</span>
+            </h2>
+            <p class="editorial-body">
+              Tertarik berdiskusi soal proyek, tugas kolaborasi, atau peluang magang Teknik
+              Informatika? Hubungi saya melalui email atau formulir statis di samping.
+            </p>
+
+            <div class="contact-direct">
+              <p class="direct-email" id="email-display">nama.kamu@email.com</p>
+              <div class="editorial-actions">
+                <button type="button" class="btn-editorial" id="copy-email-btn">SALIN EMAIL</button>
+                <a href="https://github.com/username-kamu" target="_blank" rel="noopener noreferrer"
+                  class="btn-editorial-outline">GITHUB ↗</a>
+                <a href="https://linkedin.com/in/username-kamu" target="_blank" rel="noopener noreferrer"
+                  class="btn-editorial-outline">LINKEDIN ↗</a>
+              </div>
+              <span class="status-msg" id="copy-status" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <form class="editorial-form" id="contact-form" novalidate>
+            <div class="e-field">
+              <label for="sender-name">NAMA LENGKAP</label>
+              <input type="text" id="sender-name" placeholder="Nama kamu..." required />
+            </div>
+            <div class="e-field">
+              <label for="sender-email">EMAIL</label>
+              <input type="email" id="sender-email" placeholder="email@contoh.com" required />
+            </div>
+            <div class="e-field">
+              <label for="sender-message">PESAN</label>
+              <textarea id="sender-message" rows="4" placeholder="Tulis pesan..." required></textarea>
+            </div>
+            <button type="submit" class="btn-editorial btn-submit">KIRIM VIA EMAIL</button>
+            <p class="status-msg" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <footer class="meta-bar meta-bottom">
+          <span>&copy; <span id="year-now"></span> [NAMA LENGKAP KAMU]</span>
+          <span>CREATIVE INFORMATICS PORTFOLIO</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- =================================================================
+       MODAL DOKUMENTASI PROYEK (Terbuka saat tombol LIHAT DOKUMENTASI diklik)
+       ================================================================= -->
+  <div class="doc-modal" id="doc-modal" role="dialog" aria-modal="true" aria-labelledby="doc-modal-title" hidden>
+    <div class="doc-backdrop" data-close-modal></div>
+    <div class="doc-dialog">
+      <header class="doc-header">
+        <div>
+          <span class="doc-kicker">DOKUMENTASI PROYEK 01 · UI/UX CASE STUDY</span>
+          <h2 class="doc-title" id="doc-modal-title">
+            PERANCANGAN ANTARMUKA PENGGUNA (UI/UX) WEBSITE PENDAFTARAN MAGANG DISKOMINFO PROVINSI BANTEN
+          </h2>
+        </div>
+        <button type="button" class="doc-close-btn" id="close-doc-btn" aria-label="Tutup dokumentasi">
+          ✕ TUTUP
+        </button>
+      </header>
+
+      <div class="doc-tabs" role="tablist" aria-label="Bagian Dokumentasi Proyek">
+        <button type="button" class="doc-tab active" role="tab" aria-selected="true" data-doc-tab="flow">
+          01 / RINGKASAN &amp; USER FLOW
+        </button>
+        <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="screens">
+          02 / STRUKTUR HALAMAN &amp; DESIGN SYSTEM
+        </button>
+        <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="gallery">
+          03 / GALERI MOCKUP UI
+        </button>
+      </div>
+
+      <div class="doc-body">
+        <!-- TAB 1: RINGKASAN & USER FLOW -->
+        <section class="doc-panel active" data-doc-panel="flow">
+          <div class="doc-two-col">
+            <div class="doc-box">
+              <h3>LATAR BELAKANG MASALAH</h3>
+              <p>
+                Proses pendaftaran magang secara manual atau lewat berkas fisik sering menyulitkan
+                calon peserta dalam mengetahui kuota bidang yang tersedia, kelengkapan persyaratan,
+                serta kepastian status penerimaan dari Dinas Komunikasi dan Informatika Provinsi Banten.
+              </p>
+            </div>
+            <div class="doc-box">
+              <h3>TUJUAN PERANCANGAN</h3>
+              <p>
+                Menghadirkan antarmuka website pendaftaran magang yang informatif, mudah dipahami
+                oleh mahasiswa maupun siswa SMK, mempercepat proses verifikasi admin, dan memberikan
+                pelacakan status pendaftaran secara transparan.
+              </p>
+            </div>
+          </div>
+
+          <div class="doc-flow-section">
+            <h3>ALUR PENGGUNA (USER FLOW) — CALON PESERTA MAGANG</h3>
+            <ol class="flow-steps">
+              <li>
+                <span class="flow-num">01</span>
+                <div class="flow-content">
+                  <h4>Akses Beranda Website</h4>
+                  <p>
+                    Pengguna membuka website dan melihat informasi magang, kuota bidang, serta
+                    persyaratan pendaftaran.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="flow-num">02</span>
+                <div class="flow-content">
+                  <h4>Registrasi / Login Akun</h4>
+                  <p>
+                    Calon peserta membuat akun menggunakan nama, email, dan password atau login
+                    menggunakan akun yang sudah terdaftar.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="flow-num">03</span>
+                <div class="flow-content">
+                  <h4>Pengisian Data &amp; Berkas</h4>
+                  <p>
+                    Peserta melengkapi formulir data diri, informasi akademik, serta mengunggah CV
+                    dan surat pengantar.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="flow-num">04</span>
+                <div class="flow-content">
+                  <h4>Verifikasi &amp; Seleksi</h4>
+                  <p>
+                    Admin melakukan pemeriksaan kelengkapan berkas dan bidang terkait melakukan
+                    proses seleksi calon peserta magang.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="flow-num">05</span>
+                <div class="flow-content">
+                  <h4>Hasil Seleksi &amp; Surat Balasan</h4>
+                  <p>
+                    Peserta melihat status hasil seleksi melalui dashboard dan dapat mengunduh
+                    surat balasan apabila dinyatakan diterima.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- TAB 2: STRUKTUR HALAMAN & DESIGN SYSTEM -->
+        <section class="doc-panel" data-doc-panel="screens" hidden>
+          <div class="doc-screen-grid">
+            <article class="doc-box">
+              <span class="doc-step-num">HALAMAN 01</span>
+              <h3>Halaman Login</h3>
+              <p>
+                Menampilkan kartu login putih terpusat di atas latar ruang kantor dengan logo resmi
+                Diskominfo Provinsi Banten, input Email &amp; Password, tautan Lupa Password, tombol
+                aksi hijau Login, serta tautan Daftar akun baru.
+              </p>
+            </article>
+            <article class="doc-box">
+              <span class="doc-step-num">HALAMAN 02</span>
+              <h3>Dashboard Admin</h3>
+              <p>
+                Dilengkapi sidebar hijau konsisten (Dashboard, Setting Profil, Review CV, Input
+                Nilai, Aktivitas Mahasiswa, Upload Sertifikat, Data Magang, Logout), banner status
+                verifikasi, 4 kartu statistik (Total User, Admin, Role, Terverifikasi), serta tabel
+                Data User dan Data Admin.
+              </p>
+            </article>
+            <article class="doc-box">
+              <span class="doc-step-num">HALAMAN 03</span>
+              <h3>Setting Profil</h3>
+              <p>
+                Menampilkan kartu identitas Admin Kominfo, navigasi tab <em>Edit Profil</em> dan
+                <em>Tambah Admin</em>, serta formulir Data Pribadi (Nama Lengkap, No. WhatsApp,
+                Email bertanda wajib) lengkap dengan tombol Simpan dan navigasi kembali.
+              </p>
+            </article>
+            <article class="doc-box">
+              <span class="doc-step-num">DESIGN SYSTEM</span>
+              <h3>Warna, Tipografi &amp; Komponen</h3>
+              <p>
+                Menggunakan palet hijau instansi untuk sidebar &amp; tombol utama, permukaan kartu
+                putih bersih di atas latar abu-abu terang, badge status (<em>Aktif</em> hijau &amp;
+                <em>Nonaktif</em> merah), serta tombol dan tabel ber-radius lembut agar mudah dibaca.
+              </p>
+              <div class="ds-swatches" aria-label="Palet warna antarmuka">
+                <span class="swatch"><i style="background:#00990d"></i>Hijau Utama</span>
+                <span class="swatch"><i style="background:#16a34a"></i>Tombol Aksi</span>
+                <span class="swatch"><i style="background:#ffffff"></i>Kartu Putih</span>
+                <span class="swatch"><i style="background:#f3f4f6"></i>Latar Terang</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- TAB 3: GALERI MOCKUP UI -->
+        <section class="doc-panel" data-doc-panel="gallery" hidden>
+          <p class="doc-gallery-note">
+            Klik gambar untuk memperbesar tampilan desain antarmuka Website Pendaftaran Magang
+            Diskominfo Provinsi Banten.
+          </p>
+          <div class="doc-gallery-grid">
+            <figure class="doc-mockup-card">
+              <button type="button" class="mockup-thumb-btn" data-zoom-src="assets/img/mockup-login.jpg"
+                data-zoom-caption="01. Halaman Login">
+                <img src="assets/img/mockup-login.jpg"
+                  alt="Mockup UI 1: Halaman Login Website Pendaftaran Magang Diskominfo Provinsi Banten"
+                  class="mockup-img" loading="lazy" />
+              </button>
+              <figcaption>01. Halaman Login</figcaption>
+            </figure>
+
+            <figure class="doc-mockup-card">
+              <button type="button" class="mockup-thumb-btn" data-zoom-src="assets/img/mockup-dashboard.png"
+                data-zoom-caption="02. Dashboard">
+                <img src="assets/img/mockup-dashboard.png"
+                  alt="Mockup UI 2: Halaman Dashboard Admin Kominfo Provinsi Banten" class="mockup-img"
+                  loading="lazy" />
+              </button>
+              <figcaption>02. Dashboard</figcaption>
+            </figure>
+
+            <figure class="doc-mockup-card">
+              <button type="button" class="mockup-thumb-btn" data-zoom-src="assets/img/mockup-setting-profil.png"
+                data-zoom-caption="03. Setting Profil">
+                <img src="assets/img/mockup-setting-profil.png"
+                  alt="Mockup UI 3: Halaman Setting Profil Admin Kominfo Provinsi Banten" class="mockup-img"
+                  loading="lazy" />
+              </button>
+              <figcaption>03. Setting Profil</figcaption>
+            </figure>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Perbesar Gambar Mockup UI -->
+  <div class="img-lightbox" id="img-lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau Gambar Mockup"
+    hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-content">
+      <button type="button" class="doc-close-btn lightbox-close" id="close-lightbox-btn" aria-label="Tutup pratinjau">
+        ✕ TUTUP
+      </button>
+      <img src="" alt="" id="lightbox-img" class="lightbox-img" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
